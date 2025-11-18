@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professora Infantil – Reforço Escolar</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Prof. Bianca</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      
+      <ul class="navbar-nav">
+    <li class="nav-item">
+      <a class="nav-link" href="#" onclick="mostrarCard('alfabetizacao')">Alfabetização</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#" onclick="mostrarCard('tarefas')">Tarefas Escolares</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#" onclick="mostrarCard('provas')">Preparação para Provas</a>
+    </li>
+</ul>
+
+
+      <!-- Ícones alinhados à direita -->
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="https://instagram.com" target="_blank">
+            <i class="bi bi-instagram" style="font-size: 1.4rem;"></i>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="https://wa.me/55219901000036" target="_blank">
+            <i class="bi bi-whatsapp" style="font-size: 1.4rem;"></i>
+          </a>
+        </li>
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-4">
+
+    <!-- CARD Alfabetização -->
+    <div id="card-alfabetizacao" class="info-card">
+        <h3>Alfabetização</h3>
+        <p>Aulas personalizadas para estimular a leitura, escrita e compreensão de forma divertida.</p>
+    </div>
+
+    <!-- CARD Tarefas -->
+    <div id="card-tarefas" class="info-card">
+        <h3>Tarefas Escolares</h3>
+        <p>Apoio completo nas atividades escolares do dia a dia, com acompanhamento individual.</p>
+    </div>
+
+    <!-- CARD Provas -->
+    <div id="card-provas" class="info-card">
+        <h3>Preparação para Provas</h3>
+        <p>Revisão de conteúdo e técnicas de estudo para melhorar o desempenho nas provas.</p>
+    </div>
+
+</div>
+
+
+
+    <header class="p-3 text-center bg-primary text-white">
+        <h1>Reforço Escolar com Professora Bianca</h1>
+        <p>Aulas divertidas e educativas para crianças do ensino infantil!</p>
+    </header>
+
+
+    <!-- Carrossel -->
+    <div id="carouselProfessora" class="carousel slide mt-4" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="https://plus.unsplash.com/premium_photo-1663090860219-b2d35bf440f6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100" alt="Professora ensinando aluno">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1761604478724-13fe879468cf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100" alt="Professora ajudando criança">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1587323655395-b1c77a12c89a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100" alt="Aula infantil divertida">
+            </div>
+
+        </div>
+
+        <!-- Controles -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselProfessora" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselProfessora" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    
+    <section id="horarios" class="section text-center mt-5">
+<h2>Horários Disponíveis</h2>
+<p>Atendimento de segunda a sexta • 08h às 18h</p>
+</section>
+
+
+<!-- CONTATO -->
+<section id="contato" class="section text-center mt-5">
+<h2>Contato</h2>
+<p>📞 WhatsApp: (21) 990100-0036</p>
+<p>📧 Email: professora.bianca@gmail.com</p>
+
+
+<section id="contato-form" class="contato mt-5">
+<h2>Entre em Contato</h2>
+
+
+<form id="formContato" class="form-contato">
+<label for="nome">Nome:</label>
+<input type="text" id="nome" name="nome" required>
+
+
+<label for="telefone">Telefone:</label>
+<input type="tel" id="telefone" name="telefone" required>
+
+
+<label for="email">E-mail:</label>
+<input type="email" id="email" name="email" required>
+
+
+<label for="mensagem">Mensagem:</label>
+<textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+
+<button type="submit" class="btn-enviar">Enviar</button>
+</form>
+
+<div id="alertSucesso" class="alert alert-success mt-3 text-center d-none">
+  Sua mensagem foi enviada com sucesso! 😊
+</div>
+
+
+</section>
+
+    <footer class="text-center p-3 mt-4 bg-light">
+        <p>&copy; Professora Bianca Reis – Reforço Escolar 2025</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    
+
+    <!-- JS personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>
